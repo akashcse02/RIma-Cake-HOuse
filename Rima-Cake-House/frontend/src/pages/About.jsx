@@ -1,0 +1,4 @@
+import { Link } from "react-router-dom";
+export default function About() {
+  return <main className="page-shell about-page"><div className="page-intro"><span className="eyebrow">A little about us</span><h1>Sweetness made<br/><em>personal.</em></h1><p>Rima Cake House is here to make life's little celebrations feel extra special.</p></div><div className="about-layout"><img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=1100&q=85" alt="Cake decorating"/><div><span className="eyebrow">Our promise</span><h2>Made with care,<br/>shared with joy.</h2><p>We believe a cake is more than dessert. It is a centrepiece, a surprise, a thank-you and a memory in the making. Every Rima Cake order is prepared with attention to the details that matter to you.</p><p>Our cakes are made to order for local celebrations, with delivery arranged in our service area.</p><Link to="/shop" className="btn btn-dark">Find your cake</Link></div></div></main>;
+}

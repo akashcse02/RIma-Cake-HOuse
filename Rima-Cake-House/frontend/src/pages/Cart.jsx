@@ -1,0 +1,9 @@
+import { Link } from "react-router-dom";
+import { Minus, Plus, Trash2, ArrowRight } from "lucide-react";
+import { useCart } from "../context/CartContext.jsx";
+export default function Cart() {
+  const { items, change, remove, subtotal } = useCart();
+  const money = n => `৳${n.toLocaleString("en-BD")}`;
+  if (!items.length) return <main className="page-shell empty-state"><span className="eyebrow">Your bag</span><h1>A little room<br/><em>for something sweet.</em></h1><p>Your bag is waiting for a cake.</p><Link className="btn btn-dark" to="/shop">Explore cakes</Link></main>;
+  return <main className="page-shell"><div className="page-intro compact"><span className="eyebrow">Your selection</span><h1>Shopping bag</h1><p>Lovely choices. Let's make them yours.</p></div><div className="cart-layout"><div className="cart-items">{items.map(item => <div className="cart-item" key={item._id}><img src={item.image} alt={item.name}/><div className="cart-item-info"><h3>{item.name}</h3><span>{item.weight}</span><strong>{money(item.price)}</strong><div className="qty-control"><button onClick={() => change(item._id, item.quantity - 1)}><Minus size={14}/></button><span>{item.quantity}</span><button onClick={() => change(item._id, item.quantity + 1)}><Plus size={14}/></button></div></div><button className="remove-btn" onClick={() => remove(item._id)} aria-label="Remove item"><Trash2 size={18}/></button></div>)}</div><aside className="summary-card"><h3>Order summary</h3><div><span>Subtotal</span><b>{money(subtotal)}</b></div><div><span>Local delivery</span><span>৳60</span></div><div className="summary-total"><span>Total</span><b>{money(subtotal + 60)}</b></div><p>Delivery fee is confirmed for your local area at checkout.</p><Link to="/checkout" className="btn btn-dark full">Continue to checkout <ArrowRight size={17}/></Link></aside></div></main>;
+}

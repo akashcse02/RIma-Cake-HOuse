@@ -1,0 +1,17 @@
+{
+  "name": "Rima Cake House",
+  "short_name": "Rima",
+  "description": "Handcrafted cakes for your sweetest moments.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#c94c61",
+  "icons": [
+    {
+      "src": "/rima-cake-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
