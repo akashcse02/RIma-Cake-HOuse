@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="frontend/public/rima-cake-logo.svg" alt="Rima Cake House" width="420" />
+<img src="Rima-Cake-House/frontend/public/rima-cake-logo.svg" alt="Rima Cake House" width="420" />
 
 # Rima Cake House
+<img src="Rima-Cake-House/frontend/public/rima-cake-logo.svg" alt="Rima Cake House" width="420" />
 
 ### A premium, animated, full-stack cake ordering and store management platform
 
